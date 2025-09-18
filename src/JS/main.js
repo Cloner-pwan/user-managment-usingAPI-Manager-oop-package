@@ -1,3 +1,3 @@
-import ApiManager from "cloner-api-manager";
+import side_panel from "./functions/side_panel.js";
 
-const api = new ApiManager();
+side_panel();

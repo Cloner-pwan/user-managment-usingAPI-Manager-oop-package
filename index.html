@@ -3,11 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>user managment</title>
     <script type="module" src="./src/JS/main.js" defer></script>
     <link rel="stylesheet" href="./src/css/tailwind.css" type="text/css" />
   </head>
   <body>
-    
+    <div class="w-full h-screen flex ">
+      <div class="side_panel_container w-[15%] h-full bg-[#2F1F5D] shadow-2xl flex flex-col">
+        <div class="user_managment_title w-full h-fit p-4 text-lg text-white bg-[#3F51B5] font-bold font-sans drop-shadow-2xl flex gap-2 justify-center items-center">User
+          <img src="/manager.svg" alt="svg" class="svg">
+          Managment
+        </div>
+        <div class="user_managment_items w-full h-screen bg-[#2F1F5D] flex flex-col text-lg font-bold font-mono">
+          <div class="items w-full h-16 p-5 flex items-center text-white hover:bg-[#412c7f] transition-all duration-300 cursor-pointer">
+            Users
+          </div>
+           <div class="items w-full h-16 p-5 flex items-center text-white hover:bg-[#412c7f] transition-all duration-300 cursor-pointer">
+            Settings
+          </div>
+        </div>
+
+      </div>
+      <div class="content_panel_container w-full h-full">
+        <div class="w-full h-full bg-gray-100 p-4">
+          <div id="users_content" class="items_content w-full h-full bg-white shadow-2xl rounded-lg p-4">
+            <p>this is the users page !</p>
+          </div>
+          <div id="settings_content" class="items_content w-full h-full bg-white shadow-2xl rounded-lg p-4 hidden">
+            <p>this is the settings page !</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
