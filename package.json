@@ -1,0 +1,22 @@
+{
+  "name": "user-managment",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "npx json-server db.json"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "vite": "^7.1.6"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "cloner-api-manager": "^1.0.1",
+    "json-server": "^1.0.0-beta.3",
+    "tailwindcss": "^4.1.13"
+  }
+}
