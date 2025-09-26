@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Registration</title>
+    <script type="module" src="./src/JS/main.js" defer></script>
+    <link rel="stylesheet" href="./src/css/tailwind.css" type="text/css" />
+  </head>
+  <body class="bg-gradient-to-r from-cyan-500 to-blue-500 p-4">
+    <div class="form_container mt-[60px] flex h-fit w-full items-center justify-center">
+      <div class="h-fit w-[700px] space-y-4 rounded-xl bg-white p-6 drop-shadow-2xl">
+        <h1 class="text-xl font-semibold">User Registration</h1>
+        <hr class="text-gray-400" />
+
+        <form action="#" method="post" class="flex flex-col space-y-4">
+          <!-- Full Name -->
+          <div class="flex flex-col space-y-1">
+            <label for="fullname">Full name</label>
+            <input
+              type="text"
+              name="fullname"
+              id="fullname"
+              class="rounded-md border-2 border-gray-300 px-2 py-1 duration-300 focus:border-purple-800 focus:outline-none"
+            />
+          </div>
+
+          <!-- Email -->
+          <div class="flex flex-col space-y-1">
+            <label for="email">Email</label>
+            <input
+              type="text"
+              name="email"
+              id="email"
+              class="rounded-md border-2 border-gray-300 px-2 py-1 duration-300 focus:border-purple-800 focus:outline-none"
+            />
+          </div>
+
+          <!-- Phone Number --> 
+          <div class="flex flex-col space-y-1">
+            <label for="PhoneNumber">Phone number</label>
+            <input
+              type="number"
+              name="PhoneNumber"
+              id="PhoneNumber"
+              class="rounded-md border-2 border-gray-300 px-2 py-1 duration-300 focus:border-purple-800 focus:outline-none"
+            />
+          </div>
+
+          
+          <!-- Password --> 
+          <div class="flex flex-col space-y-1">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              class="rounded-md border-2 border-gray-300 px-2 py-1 duration-300 focus:border-purple-800 focus:outline-none"
+            />
+          </div>
+
+          
+          <!-- Status -->
+          <fieldset class="space-y-2">
+            <legend class="text-gray-700 font-medium">Status</legend>
+            <div class="flex items-center space-x-6">
+              <label class="flex items-center space-x-2">
+                <input
+                  type="radio"
+                  name="status"
+                  value="active"
+                  id="status-active"
+                  required
+                  class="h-5 w-5 border-gray-300 "
+                />
+                <span class="text-gray-700">Active</span>
+              </label>
+              <label class="flex items-center space-x-2">
+                <input
+                  type="radio"
+                  name="status"
+                  value="inactive"
+                  id="status-inactive"
+                  class="h-5 w-5 border-gray-300 "
+                />
+                <span class="text-gray-700">Inactive</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Signup By -->
+          <fieldset class="space-y-2">
+            <legend class="text-gray-700 font-medium">Signup By</legend>
+            <div class="flex items-center space-x-6">
+              <label class="flex items-center space-x-2">
+                <input
+                  type="radio"
+                  name="signUpBy"
+                  value="company"
+                  id="signup-company"
+                  class="h-5 w-5 border-gray-300 "
+                />
+                <span class="text-gray-700">Company</span>
+              </label>
+              <label class="flex items-center space-x-2">
+                <input
+                  type="radio"
+                  name="signUpBy"
+                  value="superAdmin"
+                  id="signup-superadmin"
+                  class="h-5 w-5 border-gray-300 "
+                />
+                <span class="text-gray-700">SuperAdmin</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Submit Button -->
+          <button id="submitBtn" type="submit" class="btn dark-emerald-btn px-4 py-2 font-semibold">
+            Add User
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

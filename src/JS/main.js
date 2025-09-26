@@ -1,3 +1,12 @@
+import add_user from "./functions/add_user.js";
 import side_panel from "./functions/side_panel.js";
+import user_getter from "./functions/user_getter.js";
 
-side_panel();
+if (window.location.pathname.includes("index.html")) {
+    side_panel();
+    user_getter();
+}
+
+if (window.location.pathname.includes("add_user.html")) {
+    add_user();
+}

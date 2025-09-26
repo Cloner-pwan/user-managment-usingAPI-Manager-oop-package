@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -8,28 +8,95 @@
     <link rel="stylesheet" href="./src/css/tailwind.css" type="text/css" />
   </head>
   <body>
-    <div class="w-full h-screen flex ">
-      <div class="side_panel_container w-[15%] h-full bg-[#2F1F5D] shadow-2xl flex flex-col">
-        <div class="user_managment_title w-full h-fit p-4 text-lg text-white bg-[#3F51B5] font-bold font-sans drop-shadow-2xl flex gap-2 justify-center items-center">User
-          <img src="/manager.svg" alt="svg" class="svg">
+    <div class="flex h-screen w-full">
+      <div class="side_panel_container flex h-full w-[15%] flex-col bg-[#2F1F5D] shadow-2xl">
+        <div
+          class="user_managment_title flex h-fit w-full items-center justify-center gap-2 bg-[#3F51B5] p-4 font-sans text-lg font-bold text-white drop-shadow-2xl"
+        >
+          User
+          <img src="/manager.svg" alt="svg" class="svg" />
           Managment
         </div>
-        <div class="user_managment_items w-full h-screen bg-[#2F1F5D] flex flex-col text-lg font-bold font-mono">
-          <div class="items w-full h-16 p-5 flex items-center text-white hover:bg-[#412c7f] transition-all duration-300 cursor-pointer">
+        <div
+          class="user_managment_items flex h-screen w-full flex-col bg-[#2F1F5D] font-mono text-lg font-bold"
+        >
+          <div
+            class="items flex h-16 w-full cursor-pointer items-center p-5 text-white transition-all duration-300 hover:bg-[#412c7f]"
+          >
             Users
           </div>
-           <div class="items w-full h-16 p-5 flex items-center text-white hover:bg-[#412c7f] transition-all duration-300 cursor-pointer">
+          <div
+            class="items flex h-16 w-full cursor-pointer items-center p-5 text-white transition-all duration-300 hover:bg-[#412c7f]"
+          >
             Settings
           </div>
         </div>
-
       </div>
-      <div class="content_panel_container w-full h-full">
-        <div class="w-full h-full bg-gray-100 p-4">
-          <div id="users_content" class="items_content w-full h-full bg-white shadow-2xl rounded-lg p-4">
-            <p>this is the users page !</p>
+      <div class="content_panel_container h-full w-full">
+        <div class="flex h-full w-full bg-gray-100 p-4">
+          <div
+            id="users_content"
+            class="items_content h-full w-full rounded-lg bg-white p-4 shadow-2xl"
+          >
+            <h1 class="p-4 text-3xl font-normal">User list</h1>
+            <div class="btn_container mt-6 flex h-[60px] w-full items-center gap-4">
+              <a
+                href="./add_user.html"
+                class="addUserBtn ml-auto flex cursor-pointer items-center justify-center gap-2 rounded-sm bg-gray-600 px-4 py-2 text-white duration-300 hover:bg-gray-700"
+              >
+                <img src="/plus.svg" alt="add user" class="h-4 w-4" />
+                Add User
+              </a>
+              <button
+                class="downloadXLSX mr-4 flex cursor-pointer items-center gap-2 rounded border border-gray-400 bg-gray-100 px-3 py-2 font-semibold text-black duration-300 hover:bg-gray-200"
+              >
+                <img src="/download.svg" alt="download XLSX" class="svg" />
+                Excel download
+              </button>
+            </div>
+            <div class="user_cat mt-5 flex h-10 w-full justify-between px-4">
+              <div class="all_users h-fit w-fit px-2 py-2">
+                <h2 class="font-semibold">All Users: 2</h2>
+              </div>
+              <div class="view_users h-fit w-fit px-2 py-2">
+                <h2 class="font-semibold">View 5 Users</h2>
+              </div>
+            </div>
+            <div class="w-full overflow-x-auto">
+              <table class="w-full table-auto rounded-lg border border-gray-200 shadow-sm">
+                <thead class="bg-gray-200 font-medium text-gray-900">
+                  <tr>
+                    <th class="px-4 py-2 text-left">User</th>
+                    <th class="px-4 py-2 text-left">Fullname</th>
+                    <th class="min-w-[250px] px-4 py-2 text-left">Email</th>
+                    <th class="px-4 py-2 text-left">Phone</th>
+                    <th class="px-4 py-2 text-left">Active/Inactive</th>
+                    <th class="px-4 py-2 text-left">Added On</th>
+                    <th class="px-4 py-2 text-left">Signup By</th>
+                    <th class="px-4 py-2 text-left">Action</th>
+                  </tr>
+                </thead>
+                <tbody class="text-gray-700">
+                  <!-- <tr
+                    class="border-b border-gray-200 odd:bg-white even:bg-gray-200 hover:bg-gray-100"
+                  >
+                    <td class="px-4 py-2">item-9</td>
+                    <td class="px-4 py-2">item-10</td>
+                    <td class="min-w-[250px] px-4 py-2">item-11</td>
+                    <td class="px-4 py-2">item-12</td>
+                    <td class="px-4 py-2">item-13</td>
+                    <td class="px-4 py-2">item-14</td>
+                    <td class="px-4 py-2">item-15</td>
+                    <td class="flex items-center justify-start gap-1 px-4 py-2"></td>
+                  </tr> -->
+                </tbody>
+              </table>
+            </div>
           </div>
-          <div id="settings_content" class="items_content w-full h-full bg-white shadow-2xl rounded-lg p-4 hidden">
+          <div
+            id="settings_content"
+            class="items_content hidden h-full w-full rounded-lg bg-white p-4 shadow-2xl"
+          >
             <p>this is the settings page !</p>
           </div>
         </div>
