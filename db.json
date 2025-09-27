@@ -59,6 +59,18 @@
       "active": false,
       "signup_by": "COMPANY",
       "created_at": "2025-09-18T19:10:00Z"
+    },
+    {
+      "id": "6",
+      "name": "ClonerPwan",
+      "email": "parsaemami65@gmail.com",
+      "password": "Parsa138686",
+      "role": "user",
+      "phone": "1996123123",
+      "added_date": "2025-9-27",
+      "active": true,
+      "signup_by": "superAdmin",
+      "created_at": "2025-09-27T19:11:04.869Z"
     }
   ]
 }

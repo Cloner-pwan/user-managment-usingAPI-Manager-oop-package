@@ -1,7 +1,7 @@
 import add_user from "./functions/add_user.js";
+import homebtn from "./functions/homebtn.js";
 import side_panel from "./functions/side_panel.js";
 import user_getter from "./functions/user_getter.js";
-
 if (window.location.pathname.includes("index.html")) {
     side_panel();
     user_getter();
@@ -9,4 +9,5 @@ if (window.location.pathname.includes("index.html")) {
 
 if (window.location.pathname.includes("add_user.html")) {
     add_user();
+    homebtn();
 }
