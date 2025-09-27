@@ -14,10 +14,10 @@ let user_getter = async () => {
                     <td class="px-4 py-3">${user.added_date}</td>
                     <td class="px-4 py-3">${user.signup_by}</td>
                     <td class="flex items-center justify-start gap-2 px-4 py-3">
-                      <button class="btn-info w-10 h-6 rounded-sm flex justify-center items-center cursor-pointer duration-300">
+                      <button class="btn btn-info w-10 h-6 rounded-sm">
                         <img src="/pencil2.svg" alt="edit" class="svg">
                       </button>
-                      <button class="rose-btn h-6 w-10 rounded-sm flex justify-center items-center cursor-pointer duration-300">
+                      <button class="btn rose-btn h-6 w-10 rounded-sm">
                         <img src="/trash.svg" alt="edit" class="w-5 h-5">
                       </button>
                     </td>
