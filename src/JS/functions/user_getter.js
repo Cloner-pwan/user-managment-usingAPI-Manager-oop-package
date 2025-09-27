@@ -5,23 +5,23 @@ let user_getter = async () => {
   api.setEndpoint('http://localhost:3000/users');
   let get = await api.GET();
   let data = get.map(user => {
-    return `<tr class="border-b border-gray-200 odd:bg-white even:bg-gray-100 hover:bg-gray-300">
-                <td class="px-4 py-2">item-1</td>
-                <td class="px-4 py-2">${user.name}</td>
-                <td class="min-w-[250px] px-4 py-2">${user.email}</td>
-                <td class="px-4 py-2">${user.phone}</td>
-                <td class="px-4 py-2">${user.active}</td>
-                <td class="px-4 py-2">${user.added_date}</td>
-                <td class="px-4 py-2">${user.signup_by}</td>
-                <td class="px-4 py-2 flex items-center justify-start gap-2">
-                    <button class="light-emerald-btn w-10 h-6 rounded-sm flex justify-center items-center cursor-pointer duration-300">
+    return `<tr class="odd:bg-white even:bg-[#f3f7ff] dark:odd:bg-[#0f274a] dark:even:bg-[#122f57] hover:bg-[#e6f0ff] dark:hover:bg-[#1f3f6b]">
+                    <td class="px-4 py-3">${user.id}</td>
+                    <td class="px-4 py-3">${user.name}</td>
+                    <td class="min-w-[250px] px-4 py-3">${user.email}</td>
+                    <td class="px-4 py-3">${user.phone}</td>
+                    <td class="px-4 py-3">${user.active}</td>
+                    <td class="px-4 py-3">${user.added_date}</td>
+                    <td class="px-4 py-3">${user.signup_by}</td>
+                    <td class="flex items-center justify-start gap-2 px-4 py-3">
+                      <button class="btn-info w-10 h-6 rounded-sm flex justify-center items-center cursor-pointer duration-300">
                         <img src="/pencil2.svg" alt="edit" class="svg">
                       </button>
-                      <button class="light-rose-btn h-6 w-10 rounded-sm flex justify-center items-center cursor-pointer duration-300">
+                      <button class="rose-btn h-6 w-10 rounded-sm flex justify-center items-center cursor-pointer duration-300">
                         <img src="/trash.svg" alt="edit" class="w-5 h-5">
                       </button>
-                </td>
-            </tr>`;
+                    </td>
+                  </tr>`;
   });
 
   document.querySelector('tbody').insertAdjacentHTML('beforeend', data.join(''));

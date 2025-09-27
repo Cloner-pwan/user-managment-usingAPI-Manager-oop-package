@@ -1,6 +1,5 @@
-import { defineConfig } from 'vite';
-import tailwindcss from '@tailwindcss/vite';
+import tailwindcss from "@tailwindcss/vite";
 
-export default defineConfig({
+export default {
   plugins: [tailwindcss()],
-});
+};
