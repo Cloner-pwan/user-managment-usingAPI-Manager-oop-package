@@ -19,6 +19,7 @@
     "@tailwindcss/cli": "^4.1.13",
     "cloner-api-manager": "^1.0.1",
     "json-server": "^1.0.0-beta.3",
-    "tailwindcss": "^4.1.13"
+    "tailwindcss": "^4.1.13",
+    "xlsx-style": "^0.8.13"
   }
 }

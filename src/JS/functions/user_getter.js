@@ -4,6 +4,7 @@ let user_getter = async () => {
   let api = new ApiManager();
   api.setEndpoint('http://localhost:3000/users');
   let get = await api.GET();
+  // make the user profile
   let data = get.map(user => {
     return `<tr class="odd:bg-white even:bg-[#f3f7ff] dark:odd:bg-[#0f274a] dark:even:bg-[#122f57] hover:bg-[#e6f0ff] dark:hover:bg-[#1f3f6b]">
                     <td class="px-4 py-3">${user.id}</td>
